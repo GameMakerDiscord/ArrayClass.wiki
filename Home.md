@@ -3,4 +3,4 @@
 - size (int)
 - content (any*)
 ## Methods:
-- Sorry there's too many, check out the file, I think everything is pretty well documented
+- Sorry there's too many, check out ArrayClass.gml, I think everything is pretty well documented
